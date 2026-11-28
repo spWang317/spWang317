@@ -64,6 +64,15 @@ Describe the story you want to read in a sentence and get matching Korean short-
 
 - **Korea University**, College of Liberal Arts — *Applied Digital Humanities* (lecturer, 2025–)
 - Digital Humanities Winter School, KAIST (2023) and Korea University (2024) — teaching assistant
+- Invited talks: "AI and Literature" (Daejeon Science Festival, 2023), "Korean AI Data Science" (Sungkyunkwan University, 2022)
+
+---
+
+## Awards and selections
+
+- **Grand Prize (KAIST President's Award)**, KAIST AI×Failure Idea Competition, 2026 — "The Cost of Erasing AI from the Definition of Art"
+- **Grand Prize**, KAIST Failure Essay Competition, 2026 — "Papers That Could Not Be Rejected"
+- **Selected**, KAIST OverEdge 2026 (AI-agent solo founder program, top 100)
 
 ---
 
@@ -75,4 +84,5 @@ Describe the story you want to read in a sentence and get matching Korean short-
 
 ---
 
-📧 wangsp0317@kaist.ac.kr · 🌐 [spwang317.github.io](https://spwang317.github.io/)
+📧 wangsp0317@kaist.ac.kr · 🌐 [spwang317.github.io](https://spwang317.github.io/)  
+Full CV: [spwang317.github.io](https://spwang317.github.io/)
