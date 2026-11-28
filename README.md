@@ -1,120 +1,78 @@
-# Hi, I'm Sungpil Wang (왕성필) 👋
+# Sungpil Wang (왕성필)
 
-**Ph.D. Candidate @ KAIST Graduate School of Culture Technology**  
-Computational Humanist.
+**Ph.D. Candidate, KAIST Graduate School of Culture Technology** (expected Feb 2027) · Lecturer, Korea University
 
-Building pipelines that turn unstructured text into measurable structure.
-
----
-
-## 🔬 What I Do
-
-I design end-to-end ML pipelines for **unstructured text data** — from large-scale web crawling and OCR preprocessing to embedding-based analysis and LLM-powered applications.
-
-My research sits at the intersection of **Natural Language Processing** and **Computational Humanities**, with a focus on:
-- Semantic trajectory modeling in high-dimensional embedding space
-- LLM-based surprisal estimation for narrative structure analysis
-- RAG pipeline design for domain-specific text retrieval
-- Multimodal (text + image) association frameworks
+I measure what is hard to measure in text — narrative, association, and judgment in Korean literature — and use those measurements to evaluate what LLMs write and how they judge.
 
 ---
 
-## 🛠 Tech Stack
+## Research
 
-**Languages**
-`Python` `R` `SQL` `Cypher`
-
-**ML / NLP**
-`PyTorch` `HuggingFace Transformers` `Sentence-Transformers` `scikit-learn` `XGBoost` `LightGBM`
-
-**LLMs & Embeddings**
-`Solar-10.7B (4-bit quantized)` `Ko-SRoBERTa` `Whisper` `Tesseract OCR`
-
-**Data & Infra**
-`FAISS` `pandas` `NumPy` `Selenium` `MySQL` `Neo4j` `Conda/pip`
-
-**Tools**
-`Jupyter` `Git` `Linux (Ubuntu)` `NVIDIA GPU (RTX A6000)`
+- **Measuring texts:** sentence-level surprisal and embedding trajectories as measures of how stories and poems unfold; word–color association from web-scale images
+- **Evaluating LLMs:** what generative systems erase from human writing, when LLM judges agree with people, and what makes Korean hard for retrieval and dialogue
+- **Statistics first:** every measure is checked for robustness — effect sizes, non-parametric tests, controlled regression, bootstrap intervals, reliability audits
 
 ---
 
-## 📁 Projects
-
-
-
-### 📖 [Korean Flash Fiction Analysis](https://github.com/spWang317/Flash_Fiction_Analysis)
-
-Computational analysis of narrative structure in 2,636 Korean flash fiction stories using sentence-level signal trajectories.
-- Ran **Solar-10.7B** (4-bit NF4 quantized) on GPU server for sentence-level surprisal estimation across full corpus
-- Computed coherence (Ko-SRoBERTa cosine similarity) and semantic shift (cumulative context deviation)
-- Identified **5 structural archetypes** via k-means clustering on normalized 50-point trajectories
-- Validated "fracture and leap" cycle: surprisal peaks → coherence drop + semantic shift spike (Wilcoxon, Bonferroni-corrected)
-
-`Solar-10.7B` `Ko-SRoBERTa` `k-means` `KDE` `Kruskal-Wallis` `bitsandbytes`
-
----
-
-### 📐 [Prose Poetry vs. Flash Fiction: 5D Semantic Dynamics](https://github.com/spWang317/ProsePoetry_against_FlashFiction)
-
-Geometric differentiation of two visually indistinguishable short-form prose genres via semantic trajectory analysis.
-- Constructed a **5D coordinate system** (Displacement, Surprisal Volatility, Global Resonance, Curvature, Spectral Centroid) from sentence embeddings
-- Applied **PERMANOVA** (pseudo-F = 13.66, p < 0.001) and Levene's test to confirm location-driven separation
-- Validated coordinate independence: VIF < 1.2 across all 5 dimensions
-- Ablation study (Random Forest probe) confirmed Surprisal Volatility as the strongest discriminating feature
-
-`Ko-SRoBERTa` `PERMANOVA` `OLS regression` `Random Forest` `SHAP-style ablation`
-
----
-
-### 🎨 [Word–Color Association Framework](https://github.com/spWang317/Word_Color_Association)
-
-Large-scale word–color association via automated web image retrieval and CIELch color space analysis.
-- Built a fully reproducible pipeline: Google Image crawling (Selenium) → pixel-level color extraction → 10-dimensional color vector per word
-- Applied to **top 100 global brands** (cosine similarity between logos and web images) and **20th-century Anglo-American poetry** (Amy Lowell vs. Georgia Douglas Johnson)
-- Language-agnostic framework; open-source module included
-
-`Python` `Selenium` `scikit-image` `Bootstrap resampling` `CIELch`
-
----
-
-
-
-### 🎙 Audio Separate & Transcribe *(private repo)*
-> *Part of KOCCA-funded broadcasting monitoring R&D (2023–2025)*
-
-Robust speech transcription pipeline with vocal separation for noisy/music-heavy audio.
-- **Demucs (HTDemucs)** for source separation with automatic fallback logic (RMS threshold, duration check)
-- **Whisper large-v2** for timestamped transcription
-- Handles `.mp3` / `.mp4`; designed for large-scale broadcast monitoring
-
-`Demucs` `Whisper` `FFmpeg` `PyTorch`
-
----
-
-## 📄 Publications
-
-각 논문의 최신 상태는 아래 표가 유일한 기준입니다.
+## Papers and code
 
 <!-- PUBLICATIONS:START — sync.py 가 생성. 직접 고치지 마세요 -->
 
-| Title | Venue | Status |
-|---|---|---|
-| [Word-color association from large-scale online data: Methodology and applications](https://github.com/spWang317/Word_Color_Association) | PLOS ONE | Published |
-| [Information dynamics in compressed narratives: Five surprisal profiles and a fracture-and-leap cycle](https://github.com/spWang317/Flash_Fiction_Analysis) | Physica A: Statistical Mechanics and its Applications | Published · [doi](https://doi.org/10.1016/j.physa.2026.132224) |
-| [From Kinetic to Resonant Regimes: Geometric Differentiation of Prose Poetry against Flash Fiction](https://github.com/spWang317/ProsePoetry_against_FlashFiction) | Scientific Reports | Under review · [preprint](https://doi.org/10.21203/rs.3.rs-8722451/v1) |
+| Paper | Venue | Status | Code |
+|---|---|---|---|
+| [Word-color association from large-scale online data: Methodology and applications](https://doi.org/10.1371/journal.pone.0360407) | PLOS ONE | Published | [Word_Color_Association](https://github.com/spWang317/Word_Color_Association) |
+| [Information dynamics in compressed narratives: Five surprisal profiles and a fracture-and-leap cycle](https://doi.org/10.1016/j.physa.2026.132224) | Physica A: Statistical Mechanics and its Applications | Published | [Flash_Fiction_Analysis](https://github.com/spWang317/Flash_Fiction_Analysis) |
+| [Geometric Differentiation of Korean Prose Poetry against Flash Fiction](https://doi.org/10.21203/rs.3.rs-8722451/v1) | Scientific Reports | Revision submitted · preprint linked | [ProsePoetry_against_FlashFiction](https://github.com/spWang317/ProsePoetry_against_FlashFiction) |
+| Motifs of Korean Prose Poetry Seen by a Topic Model: A Reliability Audit and Critical Reading | Digital Scholarship in the Humanities | Submitted | [korean-prosepoem-reliability-audit](https://github.com/spWang317/korean-prosepoem-reliability-audit) |
+| What Generative Systems Erase: Directed Narrowing of Subject Matter in Korean Prose Poetry | Digital Scholarship in the Humanities | Under review | [korean-prosepoem-llm-coverage](https://github.com/spWang317/korean-prosepoem-llm-coverage) |
+| 11-color distributions for 36,684 English words integrated from image, text, and language-model methods | Behavior Research Methods | In preparation | Released with the paper |
+
+**Under double-blind review or in preparation for ACL Rolling Review.** Titles are given as short topics and code stays private until the review decision.
+
+| Topic | Venue | Status | Code |
+|---|---|---|---|
+| Evaluation of summarization and retrieval in Korean* | ACL Rolling Review | In preparation | Private — double-blind review; released after decision |
+| Evaluation of generation quality in Korean* | ACL Rolling Review | In preparation | Private — double-blind review; released after decision |
+| Korean dialogue benchmark* (co-author) | ACL Rolling Review | Under review | Private — double-blind review; released after decision |
+| Korean system-message benchmark* (co-author) | ACL Rolling Review | In preparation | Private — double-blind review; released after decision |
+| Narrative ending recognition in Korean* | ACL Rolling Review | In preparation | Private — double-blind review; released after decision |
 
 <!-- PUBLICATIONS:END -->
 
 ---
 
-## 🎓 Education
+## Projects
 
-- **Ph.D.** Cultural Technology, KAIST (2022–2027 expected)
-- **M.Eng.** Cultural Technology, KAIST (2020–2022)
-- **B.Eng.** Industrial & System Engineering + Culture & Arts Software + Creative Writing, Dongguk Univ. (2015–2020)
+**서점초단편 (Bookstore of Short-Short Fiction)** · *private — preparing for launch*  
+Describe the story you want to read in a sentence and get matching Korean short-short fiction. Vector search (PostgreSQL pgvector) with logged queries and reader ratings for evaluating retrieval. Selected for KAIST OverEdge 2026.
+
+**Other**
+- [Korean_Flash_Fiction_RAG](https://github.com/spWang317/Korean_Flash_Fiction_RAG) — chunk-level retrieval-augmented generation over 2,900+ Korean flash fiction texts
+- Broadcast speech separation and transcription · *private — output of a KOCCA-funded project (2023–2025)*. Demucs + Whisper pipeline for detecting literary works in 15 TV/radio channels
 
 ---
 
-## 📬 Contact
+## Tools
+
+`Python` `PyTorch` `Hugging Face Transformers` `sentence-transformers` `BERTopic` `vLLM` `bitsandbytes / QLoRA` `scikit-learn`  
+`FAISS` `ChromaDB` `BM25` `PostgreSQL + pgvector` `FastAPI` `Next.js` `Docker`  
+`Whisper` `Demucs` `KSS` `Mecab` `Kiwi` `Git` `Linux GPU servers` `LaTeX`
+
+---
+
+## Teaching
+
+- **Korea University**, College of Liberal Arts — *Applied Digital Humanities* (lecturer, 2025–)
+- Digital Humanities Winter School, KAIST (2023) and Korea University (2024) — teaching assistant
+
+---
+
+## Education
+
+- **Ph.D.** Culture Technology, KAIST (2022–2027, expected)
+- **M.S.** Culture Technology, KAIST (2020–2022)
+- **B.Eng.** Industrial Systems Engineering, with Culture & Arts Software and Creative Writing, Dongguk University (2015–2020)
+
+---
 
 📧 wangsp0317@kaist.ac.kr · 🌐 [spwang317.github.io](https://spwang317.github.io/)
