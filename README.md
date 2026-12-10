@@ -46,8 +46,8 @@ I measure what is hard to measure in text — narrative, association, and judgme
 **[convergent-literature-search](https://github.com/spWang317/convergent-literature-search)** · *literature-review agent for convergent research*  
 Takes a question that studies one field's object with another field's method, splits it into five branches (method, object theory, bridge, premises, judgement), searches KCI and OpenAlex, and checks that every answer sentence is backed by retrieved evidence. Comes with a web app for researcher trials and an MCP server that exposes the survey as tools.
 
-**서점초단편 (Bookstore of Short-Short Fiction)** · *private — preparing for launch*  
-Describe the story you want to read in a sentence and get matching Korean short-short fiction. Vector search (PostgreSQL pgvector) with logged queries and reader ratings for evaluating retrieval. Selected for KAIST OverEdge 2026.
+**[서점초단편 (Bookstore of Short-Short Fiction)](https://chodanpyeon-landing.vercel.app)** · *preparing for launch · core design published as [flash-fiction-habit-engine](https://github.com/spWang317/flash-fiction-habit-engine)*  
+One piece of Korean flash fiction delivered each day, built solo as a full-stack service (FastAPI, Next.js, PostgreSQL pgvector, Redis). The public repository carries the parts that can be shared: deterministic daily delivery, streaks with forgiveness, dwell-based completion, a per-work licence gate, hybrid ranking and a recomputable royalty statement, with a runnable demo on public-domain stories. Selected for KAIST OverEdge 2026.
 
 **[typicality-metric-feedback](https://github.com/spWang317/typicality-metric-feedback)** · *retrospective of a stopped study*  
 A typicality metric built from 2,542 Korean flash fictions was fed into a LangGraph revision agent (diagnose → feedback → revise → verify) and used to select drafts, with three LLM judges and a pre-registered analysis. The diagnostic changed revisions through its form rather than its content, and the metric separated human from model text by surface features rather than story progression, so the study was stopped. The repository keeps the design, the code and what went wrong.
