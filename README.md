@@ -49,6 +49,9 @@ Takes a question that studies one field's object with another field's method, sp
 **서점초단편 (Bookstore of Short-Short Fiction)** · *private — preparing for launch*  
 Describe the story you want to read in a sentence and get matching Korean short-short fiction. Vector search (PostgreSQL pgvector) with logged queries and reader ratings for evaluating retrieval. Selected for KAIST OverEdge 2026.
 
+**[typicality-metric-feedback](https://github.com/spWang317/typicality-metric-feedback)** · *retrospective of a stopped study*  
+A typicality metric built from 2,542 Korean flash fictions was fed into a LangGraph revision agent (diagnose → feedback → revise → verify) and used to select drafts, with three LLM judges and a pre-registered analysis. The diagnostic changed revisions through its form rather than its content, and the metric separated human from model text by surface features rather than story progression, so the study was stopped. The repository keeps the design, the code and what went wrong.
+
 **Other**
 - [Korean_Flash_Fiction_RAG](https://github.com/spWang317/Korean_Flash_Fiction_RAG) — chunk-level retrieval-augmented generation over 2,900+ Korean flash fiction texts
 - Broadcast speech separation and transcription · *private — output of a KOCCA-funded project (2023–2025)*. Demucs + Whisper pipeline for detecting literary works in 15 TV/radio channels
