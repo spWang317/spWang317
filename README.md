@@ -20,12 +20,12 @@ I measure what is hard to measure in text — narrative, association, and judgme
 
 | Paper | Venue | Status | Code |
 |---|---|---|---|
-| [Word-color association from large-scale online data: Methodology and applications](https://doi.org/10.1371/journal.pone.0360407) | PLOS ONE | Published | [Word_Color_Association](https://github.com/spWang317/Word_Color_Association) |
-| [Information dynamics in compressed narratives: Five surprisal profiles and a fracture-and-leap cycle](https://doi.org/10.1016/j.physa.2026.132224) | Physica A: Statistical Mechanics and its Applications | Published | [Flash_Fiction_Analysis](https://github.com/spWang317/Flash_Fiction_Analysis) |
-| [Geometric Differentiation of Korean Prose Poetry against Flash Fiction](https://doi.org/10.21203/rs.3.rs-8722451/v1) | Scientific Reports | Revision submitted · preprint linked | [ProsePoetry_against_FlashFiction](https://github.com/spWang317/ProsePoetry_against_FlashFiction) |
-| Motifs of Korean Prose Poetry Seen by a Topic Model: A Reliability Audit and Critical Reading | Digital Scholarship in the Humanities | Submitted | [korean-prosepoem-reliability-audit](https://github.com/spWang317/korean-prosepoem-reliability-audit) |
-| What Generative Systems Erase: Directed Narrowing of Subject Matter in Korean Prose Poetry | Digital Scholarship in the Humanities | Under review | [korean-prosepoem-llm-coverage](https://github.com/spWang317/korean-prosepoem-llm-coverage) |
-| 11-color distributions for 36,684 English words integrated from image, text, and language-model methods | Behavior Research Methods | In preparation | Released with the paper |
+| [Word-color association from large-scale online data: Methodology and applications](https://doi.org/10.1371/journal.pone.0360407) | PLOS ONE (SCIE) | Published | [Word_Color_Association](https://github.com/spWang317/Word_Color_Association) |
+| [Information dynamics in compressed narratives: Five surprisal profiles and a fracture-and-leap cycle](https://doi.org/10.1016/j.physa.2026.132224) | Physica A: Statistical Mechanics and its Applications (SCIE) | Published | [Flash_Fiction_Analysis](https://github.com/spWang317/Flash_Fiction_Analysis) |
+| [Geometric Differentiation of Korean Prose Poetry against Flash Fiction](https://doi.org/10.21203/rs.3.rs-8722451/v1) | Scientific Reports (SCIE) | Revision submitted · preprint linked | [ProsePoetry_against_FlashFiction](https://github.com/spWang317/ProsePoetry_against_FlashFiction) |
+| Motifs of Korean Prose Poetry Seen by a Topic Model: A Reliability Audit and Critical Reading | Digital Scholarship in the Humanities (SSCI, A&HCI) | Submitted | [korean-prosepoem-reliability-audit](https://github.com/spWang317/korean-prosepoem-reliability-audit) |
+| What Generative Systems Erase: Directed Narrowing of Subject Matter in Korean Prose Poetry | Digital Scholarship in the Humanities (SSCI, A&HCI) | Under review | [korean-prosepoem-llm-coverage](https://github.com/spWang317/korean-prosepoem-llm-coverage) |
+| The Combined Word–Colour Dictionary (CWCD): Colour associations of 36,684 English words from 22 published methods | Behavior Research Methods (SSCI) | In preparation | Released with the paper |
 
 **Under double-blind review or in preparation for ACL Rolling Review.** Titles are given as short topics and code stays private until the review decision.
 
