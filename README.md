@@ -43,6 +43,9 @@ I measure what is hard to measure in text — narrative, association, and judgme
 
 ## Projects
 
+**[convergent-literature-search](https://github.com/spWang317/convergent-literature-search)** · *literature-review agent for convergent research*  
+Takes a question that studies one field's object with another field's method, splits it into five branches (method, object theory, bridge, premises, judgement), searches KCI and OpenAlex, and checks that every answer sentence is backed by retrieved evidence. Comes with a web app for researcher trials and an MCP server that exposes the survey as tools.
+
 **서점초단편 (Bookstore of Short-Short Fiction)** · *private — preparing for launch*  
 Describe the story you want to read in a sentence and get matching Korean short-short fiction. Vector search (PostgreSQL pgvector) with logged queries and reader ratings for evaluating retrieval. Selected for KAIST OverEdge 2026.
 
