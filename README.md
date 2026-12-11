@@ -25,7 +25,7 @@ I measure what is hard to measure in text — narrative, association, and judgme
 | [Geometric Comparison of Korean Prose Poetry and Flash Fiction](https://doi.org/10.21203/rs.3.rs-8722451/v1) | Scientific Reports (SCIE) | Revision submitted · preprint linked | [ProsePoetry_against_FlashFiction](https://github.com/spWang317/ProsePoetry_against_FlashFiction) |
 | Motifs of Korean Prose Poetry Seen by a Topic Model: A Reliability Audit and Critical Reading | Digital Scholarship in the Humanities (SSCI, A&HCI) | Submitted | [korean-prosepoem-reliability-audit](https://github.com/spWang317/korean-prosepoem-reliability-audit) |
 | What Generative Systems Erase: Directed Narrowing of Subject Matter in Korean Prose Poetry | Digital Scholarship in the Humanities (SSCI, A&HCI) | Under review | [korean-prosepoem-llm-coverage](https://github.com/spWang317/korean-prosepoem-llm-coverage) |
-| The Combined Word–Colour Dictionary (CWCD): Colour associations of 36,684 English words from 22 published methods | Behavior Research Methods (SSCI) | In preparation | Released with the paper |
+| [The Combined Word–Colour Dictionary (CWCD): Colour associations of 36,684 English words from 22 published methods](https://doi.org/10.31234/rmgbs_v1) | Behavior Research Methods (SSCI) | Under review · preprint linked | Released with the paper |
 
 **Under double-blind review or in preparation for ACL Rolling Review.** Titles are given as short topics and code stays private until the review decision.
 
